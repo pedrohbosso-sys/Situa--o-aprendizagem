@@ -5,7 +5,7 @@ def menu():
     print("\n === MENU DE CONTATOS ===")
     print("1 - Adicionar Produto ➕")
     print("2 - Carrinho 🛒")
-    print("3 - Atualizar carrinho")
+    print("3 - Atualizar produto")
     print("4 - Deletar")
     print("0 - Sair")
 
@@ -60,7 +60,7 @@ def ver_Carrinho():
         print(f"{index + 1} - Nome: {contato['nome']}, Preço: R${contato['Preco']:.2f}")
 
 #Atualizar um produto do carrinho
-def atualizar_carrinho():
+def atualizar():
     grupo = escolher_grupo()
     if not grupo:
         return
@@ -90,11 +90,11 @@ def excluir():
         return
     dados = ler_dados()
 
-    index = int(input("Digite o número do produto que deseja excluir: ")) - 1
+    index = int(input("Digite o número do produto que deseja Remover: ")) - 1
     if 0 <= index < len(dados[grupo]):
         del dados[grupo][index]
         salvar_dados(dados)
-        print("Produto excluído com sucesso!")
+        print("Produto Removido com sucesso!")
     else:
         print("Número inválido. Voltando ao menu principal.")
 
