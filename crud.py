@@ -3,7 +3,7 @@ import json
 #Menu
 def menu():
     print("\n === MENU DE CONTATOS ===")
-    print("1 - Criar")
+    print("1 - Adicionar Produto ➕")
     print("2 - Carrinho 🛒")
     print("3 - Atualizar carrinho")
     print("4 - Deletar")
@@ -116,3 +116,5 @@ def main():
             break
         else:
             print("Opção inválida. Tente novamente.")
+
+main()
