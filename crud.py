@@ -47,6 +47,7 @@ def adicionar():
     salvar_dados(dados)
     print("Produto adicionado com sucesso!")
 
+#ver o carrinho de compras
 def ver_Carrinho():
     grupo = escolher_grupo()
     if not grupo:
@@ -108,7 +109,7 @@ def main():
         elif opcao == "2":
             ver_Carrinho()
         elif opcao == "3":
-            atualizar_carrinho()
+            atualizar()
         elif opcao == "4":
             excluir()
         elif opcao == "0":
